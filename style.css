@@ -1,0 +1,166 @@
+/* Productos */
+.producto {
+<div class="slider">
+    <div class="producto">
+        <img src="imagenes/torta1.jpg" alt="Torta de chocolate">
+        <h3>Torta de Chocolate</h3>
+        <p>Deliciosa torta de chocolate con crema y frutos.</p>
+    </div>
+    <div class="producto">
+        <img src="imagenes/dona1.jpg" alt="Dona glaseada">
+        <h3>Dona Glaseada</h3>
+        <p>Suave y esponjosa, cubierta de glaseado rosa.</p>
+    </div>
+    <div class="producto">
+        <img src="imagenes/tarta1.jpg" alt="Tarta de frutas">
+        <h3>Tarta de Frutas</h3>
+        <p>Fresca tarta con frutas de estación y crema.</p>
+    </div>
+</div>
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    background-color: #ffe4f1; /* rosa muy suave */
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: scale(1.05);
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.producto h3 {
+    color: #ff1493;
+    margin-bottom: 5px;
+}
+
+.producto p {
+    font-size: 0.95rem;
+}/* Contacto */
+#contacto {
+    margin-top: 40px;
+}
+
+.boton-contacto {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #ff1493;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: background-color 0.3s;
+}
+
+.boton-contacto:hover {
+    background-color: #ff69b4;
+}
+/* Responsive - Pantallas pequeñas */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .producto {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main h2 {
+        font-size: 1.4rem;
+    }
+
+    main p {
+        font-size: 1rem;
+    }
+
+    footer {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+}/* Header moderno */
+header {
+    background: linear-gradient(90deg, #ff69b4, #ff1493);
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.2rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Botón de contacto vibrante */
+.boton-contacto {
+    display: inline-block;
+    padding: 15px 30px;
+    background: linear-gradient(90deg, #ff1493, #ff69b4);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.boton-contacto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}body {
+    background: #fff0f5 url('imagenes/pattern.png') repeat;
+    color: #333;
+}/* Slider simple */
+.slider {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px;
+}
+
+.slider::-webkit-scrollbar {
+    height: 8px;
+}
+
+.slider::-webkit-scrollbar-thumb {
+    background-color: #ff1493;
+    border-radius: 4px;
+}.slider::-webkit-scrollbar-track {
+    background: #ffe4f1;
+}/* Animaciones */
+.animar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.animar.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}/* Efecto hover en imágenes de productos */
+.producto img {
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.producto img:hover {
+    transform: scale(1.1) rotate(3deg);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
